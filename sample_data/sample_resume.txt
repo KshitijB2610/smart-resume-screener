@@ -1,0 +1,25 @@
+Asha Verma
+Email: asha.verma@example.com | Phone: +91-9xxxxxxxxx
+
+SUMMARY
+Backend engineer with 3.5 years of experience building REST APIs and data
+pipelines in Python. Comfortable across the stack from database design to
+deployment.
+
+SKILLS
+Python, FastAPI, Flask, PostgreSQL, Docker, AWS (EC2, S3, Lambda), REST API
+design, Git, CI/CD, Pytest, Redis
+
+EXPERIENCE
+Backend Engineer, Nimbus Data Labs (2022 - Present)
+- Built and maintained microservices in FastAPI serving ~2M requests/day.
+- Designed PostgreSQL schemas and optimized slow queries, cutting p95
+  latency by 40%.
+- Set up CI/CD pipelines with GitHub Actions and Docker.
+
+Software Engineer Intern, Quickbill Systems (2021 - 2022)
+- Implemented a billing reconciliation service in Python/Flask.
+- Wrote unit and integration tests, raising coverage from 45% to 80%.
+
+EDUCATION
+B.Tech in Computer Science, Vishwakarma Institute of Technology, 2021

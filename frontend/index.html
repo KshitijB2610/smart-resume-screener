@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Resume Screener</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Smart Resume Screener</h1>
+    <p class="subtitle">Upload resumes, add a job description, and let the LLM rank candidates.</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>1. Job Description</h2>
+      <input id="jobTitle" type="text" placeholder="Job title, e.g. Backend Engineer" />
+      <textarea id="jobDescription" rows="6" placeholder="Paste the full job description here..."></textarea>
+      <button id="saveJobBtn">Save Job Description</button>
+      <p id="jobStatus" class="status"></p>
+    </section>
+
+    <section class="card">
+      <h2>2. Upload Resumes</h2>
+      <input id="resumeFiles" type="file" accept=".pdf,.txt" multiple />
+      <button id="uploadBtn">Upload &amp; Parse</button>
+      <p id="uploadStatus" class="status"></p>
+      <div id="resumeList" class="resume-list"></div>
+    </section>
+
+    <section class="card">
+      <h2>3. Match &amp; Shortlist</h2>
+      <label for="threshold">Shortlist threshold (score ≥):</label>
+      <input id="threshold" type="number" min="1" max="10" step="0.5" value="7" />
+      <button id="matchBtn">Run Matching</button>
+      <p id="matchStatus" class="status"></p>
+      <table id="resultsTable" class="results-table" hidden>
+        <thead>
+          <tr>
+            <th>Candidate</th>
+            <th>File</th>
+            <th>Score</th>
+            <th>Justification</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

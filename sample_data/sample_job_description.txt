@@ -1,0 +1,16 @@
+Job Title: Backend Engineer (Python)
+
+We are looking for a Backend Engineer to design, build, and maintain
+scalable REST APIs. You will work closely with the product team to ship
+features end-to-end, from database schema to deployment.
+
+Requirements:
+- 2+ years of experience with Python (FastAPI, Flask, or Django)
+- Strong understanding of relational databases (PostgreSQL/MySQL)
+- Experience with Docker and CI/CD pipelines
+- Familiarity with cloud platforms (AWS or GCP)
+- Comfortable writing automated tests
+
+Nice to have:
+- Experience with message queues (Redis, RabbitMQ, Kafka)
+- Exposure to LLM-powered features
